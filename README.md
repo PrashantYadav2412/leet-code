@@ -73,6 +73,7 @@ leet-code-solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0094-binary-tree-inorder-traversal/) | Easy |
+| [0095-unique-binary-search-trees-ii](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0095-unique-binary-search-trees-ii/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -81,4 +82,17 @@ leet-code-solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0094-binary-tree-inorder-traversal/) | Easy |
+| [0095-unique-binary-search-trees-ii](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0095-unique-binary-search-trees-ii/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0095-unique-binary-search-trees-ii/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0095-unique-binary-search-trees-ii/) | Medium |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0095-unique-binary-search-trees-ii/) | Medium |
 <!---LeetCode Topics End-->
