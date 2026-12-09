@@ -33,6 +33,7 @@ leet-code-solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0020-valid-parentheses/) | Easy |
+| [0094-binary-tree-inorder-traversal](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0094-binary-tree-inorder-traversal/) | Easy |
 | [0225-implement-stack-using-queues](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0225-implement-stack-using-queues/) | Easy |
 | [0901-online-stock-span](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0901-online-stock-span/) | Medium |
 ## Bracket Sequences
@@ -68,4 +69,16 @@ leet-code-solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0015-3sum/) | Medium |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0094-binary-tree-inorder-traversal/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0094-binary-tree-inorder-traversal/) | Easy |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0094-binary-tree-inorder-traversal/) | Easy |
 <!---LeetCode Topics End-->
