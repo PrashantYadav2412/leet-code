@@ -60,6 +60,7 @@ leet-code-solution
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0050-powx-n](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0050-powx-n/) | Medium |
 | [2235-add-two-integers](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/2235-add-two-integers/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -95,4 +96,8 @@ leet-code-solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0095-unique-binary-search-trees-ii/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0050-powx-n](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0050-powx-n/) | Medium |
 <!---LeetCode Topics End-->
