@@ -10,6 +10,7 @@ leet-code-solution
 | [0015-3sum](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0015-3sum/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/1480-running-sum-of-1d-array/) | Easy |
+| [1672-richest-customer-wealth](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/1672-richest-customer-wealth/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -100,4 +101,8 @@ leet-code-solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0050-powx-n/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1672-richest-customer-wealth](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/1672-richest-customer-wealth/) | Easy |
 <!---LeetCode Topics End-->
