@@ -30,6 +30,7 @@ leet-code-solution
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0020-valid-parentheses/) | Easy |
 | [0344-reverse-string](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0344-reverse-string/) | Easy |
+| [0412-fizz-buzz](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0412-fizz-buzz/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -62,6 +63,7 @@ leet-code-solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0050-powx-n/) | Medium |
+| [0412-fizz-buzz](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0412-fizz-buzz/) | Easy |
 | [2235-add-two-integers](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/2235-add-two-integers/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -105,4 +107,8 @@ leet-code-solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1672-richest-customer-wealth](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/1672-richest-customer-wealth/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0412-fizz-buzz/) | Easy |
 <!---LeetCode Topics End-->
