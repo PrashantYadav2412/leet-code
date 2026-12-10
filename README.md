@@ -62,6 +62,7 @@ leet-code-solution
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0009-palindrome-number](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0009-palindrome-number/) | Easy |
 | [0050-powx-n](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0050-powx-n/) | Medium |
 | [0412-fizz-buzz](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0412-fizz-buzz/) | Easy |
 | [2235-add-two-integers](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/2235-add-two-integers/) | Easy |
