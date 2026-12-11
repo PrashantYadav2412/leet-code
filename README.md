@@ -79,6 +79,7 @@ leet-code-solution
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0094-binary-tree-inorder-traversal/) | Easy |
 | [0095-unique-binary-search-trees-ii](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0095-unique-binary-search-trees-ii/) | Medium |
+| [2236-root-equals-sum-of-children](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/2236-root-equals-sum-of-children/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -88,6 +89,7 @@ leet-code-solution
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0094-binary-tree-inorder-traversal/) | Easy |
 | [0095-unique-binary-search-trees-ii](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0095-unique-binary-search-trees-ii/) | Medium |
+| [2236-root-equals-sum-of-children](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/2236-root-equals-sum-of-children/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
