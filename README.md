@@ -79,16 +79,19 @@ leet-code-solution
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0094-binary-tree-inorder-traversal/) | Easy |
 | [0095-unique-binary-search-trees-ii](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0095-unique-binary-search-trees-ii/) | Medium |
+| [0104-maximum-depth-of-binary-tree](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
 | [2236-root-equals-sum-of-children](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/2236-root-equals-sum-of-children/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0094-binary-tree-inorder-traversal/) | Easy |
+| [0104-maximum-depth-of-binary-tree](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0094-binary-tree-inorder-traversal/) | Easy |
 | [0095-unique-binary-search-trees-ii](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0095-unique-binary-search-trees-ii/) | Medium |
+| [0104-maximum-depth-of-binary-tree](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
 | [2236-root-equals-sum-of-children](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/2236-root-equals-sum-of-children/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -114,4 +117,8 @@ leet-code-solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0412-fizz-buzz/) | Easy |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
 <!---LeetCode Topics End-->
