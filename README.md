@@ -36,6 +36,7 @@ leet-code-solution
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0020-valid-parentheses/) | Easy |
 | [0094-binary-tree-inorder-traversal](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0094-binary-tree-inorder-traversal/) | Easy |
+| [0144-binary-tree-preorder-traversal](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0144-binary-tree-preorder-traversal/) | Easy |
 | [0225-implement-stack-using-queues](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0225-implement-stack-using-queues/) | Easy |
 | [0901-online-stock-span](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0901-online-stock-span/) | Medium |
 ## Bracket Sequences
@@ -82,6 +83,7 @@ leet-code-solution
 | [0100-same-tree](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0112-path-sum/) | Easy |
+| [0144-binary-tree-preorder-traversal](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0144-binary-tree-preorder-traversal/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0617-merge-two-binary-trees/) | Easy |
 | [2236-root-equals-sum-of-children](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/2236-root-equals-sum-of-children/) | Easy |
 ## Depth-First Search
@@ -91,6 +93,7 @@ leet-code-solution
 | [0100-same-tree](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0112-path-sum/) | Easy |
+| [0144-binary-tree-preorder-traversal](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0144-binary-tree-preorder-traversal/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0617-merge-two-binary-trees/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -100,6 +103,7 @@ leet-code-solution
 | [0100-same-tree](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0112-path-sum/) | Easy |
+| [0144-binary-tree-preorder-traversal](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0144-binary-tree-preorder-traversal/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0617-merge-two-binary-trees/) | Easy |
 | [2236-root-equals-sum-of-children](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/2236-root-equals-sum-of-children/) | Easy |
 ## Dynamic Programming
