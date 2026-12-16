@@ -20,6 +20,7 @@ leet-code-solution
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0069-sqrtx](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0069-sqrtx/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -66,6 +67,7 @@ leet-code-solution
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0009-palindrome-number/) | Easy |
 | [0050-powx-n](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0050-powx-n/) | Medium |
+| [0069-sqrtx](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0069-sqrtx/) | Easy |
 | [0412-fizz-buzz](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0412-fizz-buzz/) | Easy |
 | [2235-add-two-integers](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/2235-add-two-integers/) | Easy |
 ## Prefix Sum
@@ -145,4 +147,8 @@ leet-code-solution
 | [0112-path-sum](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0112-path-sum/) | Easy |
 | [0226-invert-binary-tree](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0226-invert-binary-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0617-merge-two-binary-trees/) | Easy |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
