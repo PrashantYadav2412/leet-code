@@ -22,6 +22,7 @@ leet-code-solution
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0069-sqrtx/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0367-valid-perfect-square](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0367-valid-perfect-square/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -68,6 +69,7 @@ leet-code-solution
 | [0009-palindrome-number](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0009-palindrome-number/) | Easy |
 | [0050-powx-n](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0050-powx-n/) | Medium |
 | [0069-sqrtx](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0069-sqrtx/) | Easy |
+| [0367-valid-perfect-square](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0367-valid-perfect-square/) | Easy |
 | [0412-fizz-buzz](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0412-fizz-buzz/) | Easy |
 | [2235-add-two-integers](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/2235-add-two-integers/) | Easy |
 ## Prefix Sum
