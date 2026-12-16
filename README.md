@@ -22,6 +22,7 @@ leet-code-solution
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0069-sqrtx/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0278-first-bad-version](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0278-first-bad-version/) | Easy |
 | [0367-valid-perfect-square](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0367-valid-perfect-square/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -153,4 +154,8 @@ leet-code-solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0069-sqrtx/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
