@@ -30,9 +30,11 @@ leet-code-solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0001-two-sum/) | Easy |
+| [0003-longest-substring-without-repeating-characters](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0020-valid-parentheses](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0020-valid-parentheses/) | Easy |
 | [0344-reverse-string](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0344-reverse-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0412-fizz-buzz/) | Easy |
@@ -160,4 +162,8 @@ leet-code-solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Easy/0278-first-bad-version/) | Easy |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/PrashantYadav2412/leet-code/tree/main/C++/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
 <!---LeetCode Topics End-->
